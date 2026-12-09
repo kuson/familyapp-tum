@@ -30,3 +30,8 @@ The owner, audience and idea are in APP_CARD.md. Progress lives in PROGRESS.md.
      e.g. "Add high score and a sound when you win". Then push.
 - Finish every task with: what changed (1-2 lines) and what to test on screen (1-3 bullets).
 - Explain things in simple words, no jargon unless asked.
+
+## Auto-save hook
+- .claude/hooks/autosave.sh runs after every reply and commits + pushes anything left over
+  as "Auto-save". It is a safety net: still make your own clear commits and keep PROGRESS.md
+  updated. Don't remove or edit the hook.
