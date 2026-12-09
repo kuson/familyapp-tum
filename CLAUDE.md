@@ -35,3 +35,18 @@ The owner, audience and idea are in APP_CARD.md. Progress lives in PROGRESS.md.
 - .claude/hooks/autosave.sh runs after every reply and commits + pushes anything left over
   as "Auto-save". It is a safety net: still make your own clear commits and keep PROGRESS.md
   updated. Don't remove or edit the hook.
+
+## Shortcut words (the owner types these)
+- "Build my app" + an app card: replace APP_CARD.md with the card, one-shot the
+  complete playable v1, then open a PR to main titled "v1 – <app name>".
+- Anything else the owner asks for is a change request: do just that one change,
+  following "How to work".
+- "Save point": update PROGRESS.md fully, commit, push, open or update the PR to
+  main, and give the PR link.
+- "Where are we?": read APP_CARD.md, PROGRESS.md and the git log; answer in 3 short
+  lines (what works, known bugs, next idea), then wait.
+- "Bug hunt" + a list: fix each one, also test at phone and tablet size, and report
+  each as fixed / not fixed.
+- "Final ship": write SPEC.md (features, screens, saved data, how to play) and
+  README.md (short intro, how to play, live link https://kuson.github.io/<repo>/,
+  where <repo> is the name of this repository), mark v1.0 in PROGRESS.md, and update the PR.
