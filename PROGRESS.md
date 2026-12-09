@@ -2,6 +2,7 @@
 
 ## v0 (app card added)
 - App card filled in: "Poom, the social animal", a coaching game that helps shy teen boys practise saying hi, small talk and presentations.
+- Language: English. Look and feel: Elden Ring style (dark fantasy).
 - Nothing is built yet. Next step: the first one-shot build.
 - Known bugs: none (no app yet).
 
