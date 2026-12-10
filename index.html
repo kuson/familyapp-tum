@@ -1,6 +1,37 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coming soon</title></head>
-<body style="font-family:system-ui;display:grid;place-items:center;height:100vh;margin:0">
-<h1>tum's app is coming soon</h1></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0a08">
+<title>Poom, the Social Animal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top" hidden>
+  <div class="top-row">
+    <div class="brand">Poom <span>the Social Animal</span></div>
+    <button class="icon-btn" data-a="sound" id="soundBtn" aria-label="Sound on or off">♪</button>
+  </div>
+  <div class="rank-row">
+    <span id="rankName">Wanderer</span>
+    <span id="courageNum">0 Courage</span>
+  </div>
+  <div class="bar" aria-hidden="true"><div id="rankBar"></div></div>
+</header>
+
+<main id="app" aria-live="polite"></main>
+
+<nav id="nav" hidden aria-label="Main menu">
+  <button data-a="go" data-n="home"><b>🔥</b>Camp</button>
+  <button data-a="go" data-n="tools"><b>🛡️</b>Tools</button>
+  <button data-a="go" data-n="chronicle"><b>📜</b>Chronicle</button>
+  <button data-a="go" data-n="guide"><b>🧭</b>Guide</button>
+</nav>
+
+<div id="banner" hidden data-a="closeBanner" role="dialog" aria-live="assertive"></div>
+
+<noscript><p style="color:#fff;padding:20px">This game needs JavaScript turned on.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
